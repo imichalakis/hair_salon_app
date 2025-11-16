@@ -9,6 +9,10 @@ venv/
 # SQLite database
 *.db
 
+# Configuration files with sensitive data
+aws_config.py
+sms_config.py
+
 # VSCode
 .vscode/
 
